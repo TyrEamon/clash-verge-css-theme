@@ -1,0 +1,482 @@
+/*
+
+
+
+*/
+section {
+  background-color: rgba(255, 255, 255, 0) !important;
+}
+
+
+html {
+font-size: 13.5px !important;
+-webkit-font-smoothing: antialiased;
+-moz-osx-font-smoothing: grayscale;
+--background-color: #f0f0f000 !important;
+}
+
+.base-container {
+  background-color: #f0f0f000 !important;
+}
+
+
+.MuiTypography-root {
+  background-color: rgba(0, 0, 0, 0) !important;
+}
+
+
+/* MuiBox 基础样式 - 全局透明背景 */
+.MuiBox-root {
+  background-color: rgba(255, 255, 255, 0) !important;
+}
+
+
+/* 全局背景图 - 透明度0.8 */
+.css-1li7dvq {
+  position: relative;
+  background-color: rgba(255, 255, 255, 0) !important;
+}
+
+.css-1li7dvq::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: url('https://cf.r2.0106010.xyz/origin_1.webp') !important;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 1;
+  z-index: -2;
+}
+
+/*浅色背景底色*/
+.css-1li7dvq::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(255, 255, 255, 0.82);
+  z-index: -1;
+}
+
+.css-l3ykv8 {
+  position: relative;
+  background-color: rgba(255, 255, 255, 0) !important;
+  color: rgb(239, 239, 239) !important;
+}
+
+.css-l3ykv8::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: url('https://cf.r2.0106010.xyz/origin_1.webp') !important;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 1;
+  z-index: -2;
+}
+
+/*深色背景底色*/
+.css-l3ykv8::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.62);
+  z-index: -1;
+}
+
+
+/* 主题模式和变量定义 */
+:root {
+/* 浅色模式变量 */
+
+--border-light: rgba(0, 0, 0, 0.08);
+--shadow-light: 0 2px 8px rgba(0, 0, 0, 0.1);
+--shadow-medium: 0 4px 16px rgba(0, 0, 0, 0.15);
+--shadow-heavy: 0 8px 32px rgba(0, 0, 0, 0.2);
+
+
+/* 布局变量 */
+--base-spacing: 0.75rem;
+--grid-gap: 0.75rem;
+--card-min-width: 220px;
+--sidebar-width: auto;
+--header-height: auto;
+--border-radius: 8px;
+--border-radius-small: 8px;
+--border-radius-large: 10px;
+--nav-item-width: auto;
+--nav-item-border-radius: 8px;
+--card-bg-light: rgba(255, 255, 255, 0.96);
+--card-bg-dark: rgba(26, 26, 26, 0.96);
+--card-bg-light-hover: rgba(255, 255, 255, 0.96);
+--card-bg-dark-hover: rgba(26, 26, 26, 0.96);
+
+/* 粒子效果变量 */
+--particle-size: 2px;
+--particle-colors:
+  #FF0000, #FF7F00, #FFFF00, #00FF00, #0000FF, #4B0082, #9400D3, /* 红橙黄绿蓝靛紫 */
+  #FF1493, #00BFFF, #32CD32, #FFD700, #ADFF2F, #FF4500, #8A2BE2, /* 亮粉，深天蓝，绿黄，金，青黄，橙红，蓝紫 */
+  #F08080, #90EE90, #ADD8E6, #FFFFE0, #FFC0CB, #DA70D6, #B0E0E6, /* 浅珊瑚，浅绿，浅蓝，浅黄，粉，紫罗兰，粉蓝 */
+  #FF69B4, #EE82EE, #87CEEB, #7CFC00, #FFDAB9, #BA55D3, #40E0D0, /* 热粉，紫罗兰，天蓝，草绿，桃，中兰，青色 */
+  #FF8C00, #00CED1, #9932CC, #FF6347, #4682B4, #D2691E, #6A5ACD; /* 暗橙，暗青，暗紫，番茄红，钢蓝，巧克力，板岩蓝 */
+}
+
+/* 深色模式变量 */
+@media (prefers-color-scheme: dark) {
+:root:not([data-theme="light"]):not(.light-mode) {
+
+  --text-secondary: rgba(255, 255, 255, 0.9);
+  --text-tertiary: rgba(255, 255, 255, 0.7);
+  --text-inverse: rgba(33, 37, 41, 0.95);
+
+  --border-light: rgba(255, 255, 255, 0.08);
+
+  --shadow-light: 0 2px 8px rgba(0, 0, 0, 0.3);
+  --shadow-medium: 0 4px 16px rgba(0, 0, 0, 0.4);
+  --shadow-heavy: 0 8px 32px rgba(0, 0, 0, 0.5);
+
+
+}
+
+
+/* 左侧导航栏：保持原应用布局，不强制放大 */
+.layout__left{
+  background: transparent !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  border-right: 1px solid var(--border-light);
+  box-shadow: none !important;
+}
+
+/* ========================================
+ Material-UI 组件优化
+ ======================================== */
+
+/* 按钮组件：简约 */
+.MuiButton-root {
+  border: 1px solid var(--border-light) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  border-radius: 8px !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+/* =========================================
+   简约收尾覆盖
+   ========================================= */
+
+/* 字体 */
+body,
+button,
+input,
+textarea,
+select,
+.MuiTypography-root {
+  font-family:
+    "Segoe UI Variable",
+    "Segoe UI",
+    "Microsoft YaHei UI",
+    "Microsoft YaHei",
+    sans-serif !important;
+  line-height: 1.38 !important;
+}
+
+/* 原主题里所有动画都关闭 */
+*,
+*::before,
+*::after {
+  animation: none !important;
+}
+
+/* 普通 hover 不位移 */
+.MuiButton-root:hover,
+.MuiListItemButton-root:hover {
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+/* 弹窗：完全不透明 */
+.MuiDialog-paper,
+.MuiDialog-root .MuiPaper-root,
+.MuiDialog-container > .MuiPaper-root,
+.MuiModal-root .MuiDialog-paper,
+[role="dialog"],
+[aria-modal="true"] {
+  background: rgb(24, 24, 26) !important;
+  background-color: rgb(24, 24, 26) !important;
+  background-image: none !important;
+  opacity: 1 !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  border: 1px solid rgba(255,255,255,.09) !important;
+  outline: none !important;
+  box-shadow: 0 16px 46px rgba(0,0,0,.58) !important;
+}
+
+/* 弹窗后方遮罩 */
+.MuiBackdrop-root,
+.MuiModal-backdrop {
+  background: rgba(0,0,0,.62) !important;
+  background-color: rgba(0,0,0,.62) !important;
+  opacity: 1 !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+/* 下拉菜单：完全不透明 */
+.MuiPopover-paper,
+.MuiMenu-paper,
+.MuiAutocomplete-paper,
+[role="menu"],
+[role="listbox"] {
+  background: rgb(28,28,30) !important;
+  background-color: rgb(28,28,30) !important;
+  background-image: none !important;
+  opacity: 1 !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  border: 1px solid rgba(255,255,255,.09) !important;
+}
+
+/* 输入框 */
+input,
+textarea,
+select,
+.MuiOutlinedInput-root {
+  font-size: .94rem !important;
+}
+
+
+
+
+
+/* =========================================
+   卡片 Hover 修复
+   鼠标移入时保持实体，不再突然透明
+   ========================================= */
+
+/* 这些是原主题里实际用于卡片的类 */
+.css-1ow8u3y,
+.css-1rgmi2n,
+.css-bjjbb7,
+.css-hds0vx,
+.css-aafiep,
+.css-xd8r7u,
+.css-ya2z3b,
+.css-8sla8j,
+.css-ulr2qx,
+.css-17rlh6j,
+.MuiBox-root.css-td54yc,
+.MuiBox-root.css-qhetv7 {
+  background-color: var(--card-bg-light) !important;
+  transition: background-color 0.12s ease !important;
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+/* 浅色模式 hover：保持和正常卡片一样，不透明化 */
+.css-1ow8u3y:hover,
+.css-1rgmi2n:hover,
+.css-bjjbb7:hover,
+.css-hds0vx:hover,
+.css-aafiep:hover,
+.css-xd8r7u:hover,
+.css-ya2z3b:hover,
+.css-8sla8j:hover,
+.css-ulr2qx:hover,
+.css-17rlh6j:hover,
+.MuiBox-root.css-td54yc:hover,
+.MuiBox-root.css-qhetv7:hover {
+  background-color: var(--card-bg-light) !important;
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+/* 深色模式正常卡片 */
+.css-l3ykv8 .css-1ow8u3y,
+.css-l3ykv8 .css-1rgmi2n,
+.css-l3ykv8 .css-bjjbb7,
+.css-l3ykv8 .css-hds0vx,
+.css-l3ykv8 .css-aafiep,
+.css-l3ykv8 .css-xd8r7u,
+.css-l3ykv8 .css-ya2z3b,
+.css-l3ykv8 .css-8sla8j,
+.css-l3ykv8 .css-ulr2qx,
+.css-l3ykv8 .css-17rlh6j,
+.css-l3ykv8 .MuiBox-root.css-td54yc,
+.css-l3ykv8 .MuiBox-root.css-qhetv7 {
+  background-color: var(--card-bg-dark) !important;
+}
+
+/* 深色模式 hover：同样保持实体 */
+.css-l3ykv8 .css-1ow8u3y:hover,
+.css-l3ykv8 .css-1rgmi2n:hover,
+.css-l3ykv8 .css-bjjbb7:hover,
+.css-l3ykv8 .css-hds0vx:hover,
+.css-l3ykv8 .css-aafiep:hover,
+.css-l3ykv8 .css-xd8r7u:hover,
+.css-l3ykv8 .css-ya2z3b:hover,
+.css-l3ykv8 .css-8sla8j:hover,
+.css-l3ykv8 .css-ulr2qx:hover,
+.css-l3ykv8 .css-17rlh6j:hover,
+.css-l3ykv8 .MuiBox-root.css-td54yc:hover,
+.css-l3ykv8 .MuiBox-root.css-qhetv7:hover {
+  background-color: var(--card-bg-dark) !important;
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+/* =========================================
+   Switch 修复
+   不让通用按钮样式污染开关
+   ========================================= */
+
+.MuiSwitch-root {
+  background: transparent !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+/* Switch 内部点击层本质上也是 ButtonBase，必须单独清掉边框 */
+.MuiSwitch-switchBase,
+.MuiSwitch-root .MuiButtonBase-root {
+  background: transparent !important;
+  border: none !important;
+  outline: none !important;
+  border-radius: 50% !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+/* 鼠标移入也不要额外出现边框/底板 */
+.MuiSwitch-switchBase:hover,
+.MuiSwitch-root .MuiButtonBase-root:hover {
+  background: transparent !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* 保持 MUI 自己的圆形滑块 */
+.MuiSwitch-thumb {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  border-radius: 50% !important;
+}
+
+/* 轨道只保留原本的胶囊轨道，不额外套外框 */
+.MuiSwitch-track {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* 滚动条 */
+::-webkit-scrollbar {
+  width: 5px !important;
+  height: 5px !important;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent !important;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(150,150,155,.28) !important;
+  border-radius: 999px !important;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(180,180,185,.42) !important;
+}
+
+/* =========================================
+   字体与尺寸微调
+   ========================================= */
+
+html {
+  font-size: 13px !important;
+}
+
+body,
+button,
+input,
+textarea,
+select,
+.MuiTypography-root {
+  font-family:
+    "Segoe UI Variable",
+    "Microsoft YaHei UI",
+    "Microsoft YaHei",
+    sans-serif !important;
+
+  line-height: 1.35 !important;
+  letter-spacing: 0 !important;
+}
+
+/* 普通正文 */
+.MuiTypography-body1,
+.MuiTypography-body2 {
+  font-weight: 400 !important;
+}
+
+/* 左侧菜单 */
+.MuiListItemText-primary {
+  font-size: 1rem !important;
+  font-weight: 500 !important;
+}
+
+/* 页面大标题，例如 设置 / 解锁测试 */
+h1,
+h2,
+.MuiTypography-h4,
+.MuiTypography-h5 {
+  font-size: 1.35rem !important;
+  font-weight: 650 !important;
+}
+
+/* 卡片标题 */
+h3,
+h4,
+h5,
+h6,
+.MuiTypography-h6 {
+  font-size: 1.08rem !important;
+  font-weight: 600 !important;
+}
+
+/* 按钮、输入框 */
+button,
+.MuiButton-root,
+input,
+textarea,
+select,
+.MuiInputBase-root {
+  font-size: 0.95rem !important;
+}
+
+/* 小字、说明、时间 */
+.MuiTypography-caption,
+.MuiFormHelperText-root {
+  font-size: 0.86rem !important;
+  font-weight: 400 !important;
+}
